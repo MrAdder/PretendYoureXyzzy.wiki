@@ -1,5 +1,3 @@
-TODO: Placeholder. Need the link for changelog.
-
 ## What
 
 There are two parts to identification codes: The password-like value you enter when connecting, and the resulting 11 character verification code. The former is a secret that you should not share with anybody, and the latter is viewable to everybody as proof that you know the former.
