@@ -48,7 +48,7 @@ Anybody can use any Cardcast decks for which they know the code without having t
 
 ## Images on cards
 
-Images are now safely supported on cards. Existing cards will need updated to work with this.
+Images are now safely supported on white cards (probably will add to black cards in the next update). Existing cards will need updated to work with this.
 
 To display an image (and only an image) on a card, the card text must match this format EXACTLY (with no other text before or after):
 
