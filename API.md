@@ -1,7 +1,7 @@
 Work-in-progress API documentation.
 
 # Definitions
-**BASE_URL**: The base URL of the web application. This would typically be http://pyx.socialgamer.net/ if you are using my server.  
+**BASE_URL**: The base URL of the web application, e.g. `https://pyx.example.com/` -- this will be wherever the server operator you're connecting to has it deployed.  
 **CONFIG_URL**: The URL to the configuration data. This is BASE_URL/js/cah/config.js  
 **AJAX_URL**: URL to the client action servlet. This should be parsed out of the data returned from CONFIG_URL.  
 **LONGPOLL_URL**: URL to the long-poll servlet. This should be parsed out of the data returned from CONFIG_URL.  
@@ -28,7 +28,7 @@ Logging in with nickname "my_nickname"
 
 ```
 POST /AjaxServlet HTTP/1.1
-Host: pyx.socialgamer.net
+Host: pyx.example.com
 Content-type: application/x-www-form-encoded
 Content-length: 21
 User-agent: Awesome PYX Client/1.0 (Android 4.1.1)
