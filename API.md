@@ -5,7 +5,7 @@ Work-in-progress API documentation.
 **CONFIG_URL**: The URL to the configuration data. This is BASE_URL/js/cah/config.js  
 **AJAX_URL**: URL to the client action servlet. This should be parsed out of the data returned from CONFIG_URL.  
 **LONGPOLL_URL**: URL to the long-poll servlet. This should be parsed out of the data returned from CONFIG_URL.  
-**Constants**: Any references to "constants" would be referring to the data defined in https://github.com/ajanata/PretendYoureXyzzy/blob/master/src/net/socialgamer/cah/Constants.java. These values are used to express commands and parameters over the wire. Some UI strings are defined here as well (which you are free to replace with something equivalent).  
+**Constants**: Any references to "constants" would be referring to the data defined in https://github.com/MrAdder/PretendYoureXyzzy/blob/master/src/main/java/net/socialgamer/cah/Constants.java. These values are used to express commands and parameters over the wire. Some UI strings are defined here as well (which you are free to replace with something equivalent).  
  * Any of the following names refer to an enum in the constants file: AjaxRequest, AjaxResponse, AjaxOperation, ErrorCode, LongPollEvent  
 **CONSTANTS_URL**: URL to the JavaScript version of the wire constants. This is BASE_URL/js/cah.constants.js  
 
